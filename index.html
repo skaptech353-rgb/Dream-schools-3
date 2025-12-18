@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dream Schools - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<nav class="nav">
+  <!-- Logo (Click to Home) -->
+  <div class="logo">
+    <a href="index.html">Dream Schools</a>
+  </div>
+
+  <!-- Navigation Links -->
+  <ul id="nav-menu" class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Schools</a></li>
+    <li><a href="search.html">Search</a></li>
+    <li><a href="sitemap.html">Site Map</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <!-- Hamburger -->
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+
+
+  <!-- HEADER -->
+    <header class="site-header" id="home">
+    <div class="carousel">
+      <div class="slide active"
+        style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ4joElX0utBafn-OqP8sltMlbf24jRHJzyQ&s');">
+      </div>
+      <div class="slide"
+        style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbOC6clfs6U8WXJBPFxrWBgIa9enHH7HVoVw&s');">
+      </div>
+      <div class="slide"
+        style="background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20240914/pngtree-diverse-group-of-students-studying-in-a-library-with-open-books-image_16203293.jpg');">
+      </div>
+    </div>
+
+    <!-- Dark Overlay -->
+    <div class="overlay"></div>
+
+    <div class="container header-content">
+      <div class="brand">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgs_VagkMApDutuR0HetjAU8-aq2l0NAyFng&s"
+          alt="School Logo">
+        <div class="brand-text">
+          <h1>Dream Schools</h1>
+          <h3>Learning • Growth • Success</h3>
+          <a href="#joinForm" class="cta-btn" id="openFormBtn">Join Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Form -->
+ <!-- Join Form Modal -->
+<div id="joinFormModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" id="closeFormBtn">&times;</span>
+    <h2>Join Dream Schools</h2>
+    <p>Fill in your details and our team will contact you!</p>
+    <form id="joinForm">
+      <input type="text" name="fullName" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <select name="class" required>
+        <option value="">Select Class</option>
+        <option>Nursery</option>
+        <option>KG</option>
+        <option>1st Grade</option>
+        <option>2nd Grade</option>
+        <option>3rd Grade</option>
+        <option>4th Grade</option>
+        <option>5th Grade</option>
+        <option>6th Grade</option>
+        <option>7th Grade</option>
+        <option>8th Grade</option>
+      </select>
+      <textarea name="message" placeholder="Message (Optional)"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</div>
+
+  </header>
+  <!-- FACILITIES -->
+     <section id="facilities" class="facilities">
+    <h2>Our Schools and Facilities</h2><br>
+    <div class="school-info-container">
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs59NNjks5lkbWWUs4uTY3wqGlqxBhwzNwng&s"
+          alt="Smart School">
+        <h3>The Smart School – North Nazimabad</h3>
+        <p>Maximum Intake: 700 students<br>Library: Yes<br>Canteen: Yes<br>Boarding: Yes<br>Sports: Football, Cricket,
+          Basketball</p>
+        <button><a href="https://drive.google.com/file/d/1NzVw3SI9LaIvdJzgx2BWTlJ4gm1IVeee/view?usp=sharing" target="_blank">Open Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrRC-v17LY9mE9GmfQbPDaE1LCXtWkpTi3Fw&s"
+          alt="Paradise School">
+        <h3>The Paradise School – Downtown Campus</h3>
+        <p>Maximum Intake: 500 students<br>Library: Yes<br>Canteen: Yes<br>Boarding: Yes<br>Sports: Cricket, Table
+          Tennis</p>
+        <button><a href="https://drive.google.com/file/d/1FTJiArmrvj_3RSLj3CqM3jQPmEXWlR_z/view?usp=sharing" target="_blank">Open Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgEkTey0FVYka7D0AY2f9CoUv903WsU1McGg&s"
+          alt="Happy Palace">
+        <h3>Happy Palace Grammar School – FB Area</h3>
+        <p>Maximum Intake: 850 students<br>Library: Yes<br>Canteen: Yes<br>Boarding: No<br>Sports: Football, Badminton
+        </p>
+        <button><a href="https://drive.google.com/file/d/1JCA96mzwfqCbC1UOQ2Q0ZU3Iaf4q8o3M/view?usp=drive_link" target="_blank">Open Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0MDfRu1ymhyku_ckbPe2rRwsdz1JxZS61DA&s"
+          alt="Oxford International">
+        <h3>Oxford International English School – Gulshan</h3>
+        <p>Maximum Intake: 600 students<br>Library: Yes<br>Canteen: Yes<br>Sports: Cricket, Basketball, Football, hockey
+        </p>
+        <button><a href="https://drive.google.com/file/d/1H3icNMJuXrh88e4dChp5rL12E9GZwuZa/view?usp=drive_link" target="_blank">Open
+            Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRS0tcyIx1Q9Ck7NjgYiXSomWBGjebf6qbNw&s"
+          alt="City Beacon">
+        <h3>The Beacon School – Saddar Campus</h3>
+        <p>Maximum Intake: 750 students<br>Library: Yes<br>Canteen: Yes<br>Sports: Gymnastics, Football</p>
+        <button><a href="https://drive.google.com/file/d/1pZPY365TnP_hNBznFx4nCh3XMlo2RBjb/view?usp=drive_link" target="_blank">Open Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img
+          src="https://www.crescentschool.edu.pk/wp-content/uploads/elementor/thumbs/school-logo-p1ridslgilis3fpht2hubthjia16sen2xb8pqn05ea.png"
+          alt="Crescent Model">
+        <h3>Crescent Model School – Clifton</h3>
+        <p>Maximum Intake: 900 students<br>Library: Yes<br>Canteen: Yes<br>Sports: Cricket, Swimming</p>
+        <button><a href="https://drive.google.com/file/d/1R_1wsdY5WTfJGukOLWurrTUcCL0F4Z3E/view?usp=drive_link" target="_blank">Open Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLIxT4r3Dqif38lHND7vM5THrA36ANlzmPGg&s"
+          alt="Superior Public">
+        <h3>Superior Public School – Korangi</h3>
+        <p>Maximum Intake: 650 students<br>Library: Yes<br>Canteen: No<br>Sports: Volleyball, Football</p>
+        <button><a href="https://drive.google.com/file/d/1ftyBUtgG4ocePxcdSVYtGqEC2dEsLxOC/view?usp=drive_link" target="_blank">Open Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDqnQ6Ov84Xgx1ptACR8NbdBULoWwVuRJ6qA&s"
+          alt="Aspire Scholars">
+        <h3>Aspire Scholars Academy – PECHS</h3>
+        <p>Maximum Intake: 500 students<br>Library: Yes<br>Canteen: Yes<br>Sports: Cricket, Table Tennis</p>
+        <button><a href="https://drive.google.com/file/d/1DT7-TTuSFEvOf00f6YXfg4cr-x6DFCg1/view?usp=drive_link" target="_blank">Open Info</a></button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LOCATIONS -->
+     <section id="location" class="location-section">
+  <h2>📍 Our Locations</h2>
+  <p class="loc-subtitle">Find our campuses across Karachi.</p>
+
+  <div class="locations-grid">
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=The+Smart+School+North+Nazimabad&output=embed"></iframe>
+      <p>The Smart School – North Nazimabad</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=The+Paradise+School+Downtown+Karachi&output=embed"></iframe>
+      <p>The Paradise School – Downtown</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=Happy+Palace+Grammar+School+FB+Area&output=embed"></iframe>
+      <p>Happy Palace Grammar School – FB Area</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=Oxford+International+School+Gulshan&output=embed"></iframe>
+      <p>Oxford International School – Gulshan</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=City+Beacon+School+Saddar+Karachi&output=embed"></iframe>
+      <p>City Beacon School – Saddar</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=Crescent+Model+School+Clifton&output=embed"></iframe>
+      <p>Crescent Model School – Clifton</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=Superior+Public+School+Korangi&output=embed"></iframe>
+      <p>Superior Public School – Korangi</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=Aspire+Scholars+Academy+PECHS&output=embed"></iframe>
+      <p>Aspire Scholars Academy – PECHS</p>
+    </div>
+
+  </div>
+</section>
+  <!-- FOOTER -->
+<footer class="ultra-footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <h3>About Us</h3>
+      <p>
+        We are dedicated to providing high-quality services and digital solutions 
+        that help individuals and businesses grow. Our mission is to deliver 
+        reliable, innovative, and user-friendly experiences that make a real 
+        difference. With a focus on trust, transparency, and excellence, we aim 
+        to build long-term relationships and offer value that goes beyond expectations.
+      </p>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+     <a href="index.html">Home</a>
+    <a href="about.html">About Schools</a>
+    <a href="index.html#facilities">Facilities</a>
+    <a href="index.html#search">Search</a>
+    <a href="index.html#location">Location</a>
+    <a href="sitemap.html">Site Map</a>
+    <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h3>Contact Info</h3>
+      <p>📍 Karachi, Pakistan</p>
+      <p>📞 +92 300 1234567</p>
+      <p>📧 info@dreamweaver.edu.pk</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 The Dream Weaver School — Designed With ❤️ Aptech Team
+  </div>
+</footer>
+
+
+  <script>
+function toggleMenu() {
+  document.getElementById("nav-menu").classList.toggle("active");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("nav-menu").classList.remove("active");
+  });
+});
+
+// Close menu when clicking any link
+document.querySelectorAll("#nav-menu a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("nav-menu").classList.remove("show");
+    document.querySelector(".hamburger").classList.remove("active");
+  });
+});
+
+    function toggleMenu() {
+  const menu = document.getElementById("nav-menu");
+  menu.classList.toggle("show");
+}
+    const openBtn = document.getElementById('openFormBtn');
+    const modal = document.getElementById('joinFormModal');
+    const closeBtn = document.getElementById('closeFormBtn');
+
+    // Open modal
+    openBtn.onclick = function (e) {
+      e.preventDefault();
+      modal.style.display = 'flex';
+    }
+
+    // Close modal
+    closeBtn.onclick = function () {
+      modal.style.display = 'none';
+    }
+
+    // Close modal if clicked outside the box
+    window.onclick = function (e) {
+      if (e.target == modal) {
+        modal.style.display = 'none';
+      }
+    }
+
+// Form submit with validation + Web3Forms
+const joinForm = document.getElementById('joinForm');
+
+if(joinForm){
+  joinForm.addEventListener('submit', async function(e){
+    e.preventDefault();
+
+    const submitBtn = joinForm.querySelector('button[type="submit"]');
+    const originalText = submitBtn.textContent;
+    submitBtn.textContent = "Sending...";
+    submitBtn.disabled = true;
+
+    const statusDiv = document.createElement('div');
+    statusDiv.style.marginBottom = "10px";
+    joinForm.prepend(statusDiv);
+
+    // Get form values
+    const fullName = joinForm.fullName.value.trim();
+    const email = joinForm.email.value.trim();
+    const phone = joinForm.phone.value.trim();
+    const selectedClass = joinForm.class.value;
+
+    // Simple validation
+    const nameRegex = /^[a-zA-Z\s]+$/;
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const phoneRegex = /^[0-9]{7,15}$/; // basic phone validation
+
+    if(fullName === "" || !nameRegex.test(fullName)){
+      statusDiv.textContent = "⚠ Please enter a valid name!";
+      statusDiv.style.color = "red";
+      submitBtn.textContent = originalText;
+      submitBtn.disabled = false;
+      return;
+    }
+    if(email === "" || !emailRegex.test(email)){
+      statusDiv.textContent = "⚠ Please enter a valid email!";
+      statusDiv.style.color = "red";
+      submitBtn.textContent = originalText;
+      submitBtn.disabled = false;
+      return;
+    }
+    if(phone === "" || !phoneRegex.test(phone)){
+      statusDiv.textContent = "⚠ Please enter a valid phone number!";
+      statusDiv.style.color = "red";
+      submitBtn.textContent = originalText;
+      submitBtn.disabled = false;
+      return;
+    }
+    if(selectedClass === ""){
+      statusDiv.textContent = "⚠ Please select a class!";
+      statusDiv.style.color = "red";
+      submitBtn.textContent = originalText;
+      submitBtn.disabled = false;
+      return;
+    }
+
+    // Prepare FormData
+    const formData = new FormData(joinForm);
+    formData.append("access_key", "ea22eaba-59f9-472c-8f65-0b213405661c"); // Apni Web3Forms key yaha
+
+    try{
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData
+      });
+
+      const data = await response.json();
+
+      if(response.ok){
+        statusDiv.textContent = "✅ Your application has been submitted!";
+        statusDiv.style.color = "green";
+        joinForm.reset();
+      } else {
+        statusDiv.textContent = "⚠ Error: " + (data.message || "Please try again");
+        statusDiv.style.color = "red";
+      }
+    } catch(err){
+      statusDiv.textContent = "⚠ Something went wrong. Please try again.";
+      statusDiv.style.color = "red";
+    } finally {
+      submitBtn.textContent = originalText;
+      submitBtn.disabled = false;
+    }
+  });
+}
+function toggleMenu() {
+  const navLinks = document.querySelector('.nav-links');
+  navLinks.classList.toggle('active');
+}
+
+// Close menu when a link is clicked (for mobile)
+const navItems = document.querySelectorAll('.nav-links a');
+
+navItems.forEach(item => {
+  item.addEventListener('click', () => {
+    const navLinks = document.querySelector('.nav-links');
+    if(navLinks.classList.contains('active')){
+      navLinks.classList.remove('active');
+    }
+  });
+});
+
+
+    </script>
+</body>
+</html>

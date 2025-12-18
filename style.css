@@ -1,0 +1,1525 @@
+ /* 🌤️ LIGHT THEME GENERAL STYLING */
+   /* 🌟 Blue + Yellow Education Theme */
+
+   /* Global */
+   * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+   }
+
+   body {
+     font-family: "Segoe UI", sans-serif;
+     margin: 0;
+     background-color: #f5f7ff;
+     color: #1a1a1a;
+     overflow-x: hidden;
+  padding-top: 60px; /* navbar ki height ke barabar */
+   }
+   * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+body {
+  padding-top: 60px;
+}
+
+
+   /* ===== Full Page Carousel ===== */
+   /* ===== Full Page Carousel ===== */
+   .carousel {
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100vh;
+     overflow: hidden;
+     z-index: -2;
+   }
+
+   .slide {
+     position: absolute;
+     width: 100%;
+     height: 100%;
+     background-size: cover;
+     background-position: center;
+     opacity: 0;
+     transition: opacity 2s ease-in-out;
+   }
+
+   .slide.active {
+     opacity: 1;
+   }
+
+   /* Overlay for clean look */
+   .overlay {
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100vh;
+     background: rgba(0, 0, 0, 0.35);
+     z-index: -1;
+   }
+
+   /* HEADER */
+   header.site-header {
+     background: url('school-banner.jpg') no-repeat center center/cover;
+     padding: 100px 20px;
+     text-align: center;
+     background-blend-mode: overlay;
+     color: white;
+   }
+
+   header .brand img {
+     width: 110px;
+     height: 110px;
+     border-radius: 50%;
+     border: 3px solid #f7c600;
+   }
+
+   .brand-text h1 {
+     font-size: 2.5rem;
+     margin: 10px 0 5px;
+     color: #ffffff;
+     text-shadow: 0 0 8px rgba(255, 222, 89, 0.9);
+   }
+
+   .brand-text h3 {
+     font-weight: 400;
+     color: #fff8d2;
+   }
+
+   header {
+     padding-top: 70px;
+   }
+
+   .site-header {
+     position: relative;
+     height: 100vh;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     text-align: center;
+     color: #fff;
+     padding: 0 20px;
+   }
+
+   .brand img {
+     width: 80px;
+     height: 80px;
+     object-fit: contain;
+     margin-bottom: 20px;
+   }
+
+   .brand-text h1 {
+     font-size: 4rem;
+     font-weight: 900;
+     letter-spacing: 2px;
+     background: linear-gradient(90deg, #00b7ff, #0056d6);
+     background-clip: text;
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+     text-shadow: 0 0 10px rgba(0, 183, 255, 0.4);
+     margin-bottom: 15px;
+   }
+
+   .brand-text h3 {
+     font-size: 1.5rem;
+     opacity: 0.85;
+     margin-bottom: 30px;
+     letter-spacing: 1px;
+   }
+
+   /* CTA Button */
+   .cta-btn {
+     display: inline-block;
+     padding: 10px 25px;
+     background: linear-gradient(90deg, #00c6ff, #0072ff);
+     color: #fff;
+     font-weight: 600;
+     border-radius: 25px;
+     text-decoration: none;
+     transition: 0.3s ease;
+   }
+
+   .cta-btn:hover {
+     opacity: 0.85;
+   }
+
+   /* Modal Background */
+   .modal {
+     display: none;
+     /* hidden by default */
+     position: fixed;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     background: rgba(0, 0, 0, 0.7);
+     justify-content: center;
+     align-items: center;
+     z-index: 1000;
+   }
+
+   /* Modal Content Box */
+   .modal-content {
+     background: #0d1b2a;
+     color: #fff;
+     padding: 30px;
+     border-radius: 15px;
+     width: 90%;
+     max-width: 450px;
+     text-align: center;
+     position: relative;
+     box-shadow: 0 0 20px rgba(0, 198, 255, 0.5);
+   }
+
+   /* Close Button */
+   .close-btn {
+     position: absolute;
+     top: 15px;
+     right: 20px;
+     font-size: 1.5rem;
+     cursor: pointer;
+   }
+
+   /* Form Inputs */
+   .modal-content input,
+   .modal-content select,
+   .modal-content textarea {
+     width: 100%;
+     padding: 10px 15px;
+     margin: 10px 0;
+     border: none;
+     border-radius: 10px;
+     background: #1a2a3a;
+     color: #fff;
+     font-size: 0.9rem;
+   }
+
+   /* Submit Button */
+   .modal-content button {
+     background: linear-gradient(90deg, #00c6ff, #0072ff);
+     border: none;
+     color: #fff;
+     padding: 10px 20px;
+     border-radius: 25px;
+     font-weight: 600;
+     cursor: pointer;
+     margin-top: 10px;
+     transition: 0.3s ease;
+   }
+
+   .modal-content button:hover {
+     opacity: 0.85;
+   }
+
+   /* NAVIGATION */
+ /* NAVBAR BASIC (Original) */
+.nav {
+  background: #ffffff;       /* solid white, ya thoda transparent bhi kar sakte ho */
+  padding: 8px 50px;         /* height thodi chhoti, left-right thodi lambi */
+  position: sticky;           /* scroll ke time upar chipke rahe */
+  top: 0;
+  width: 100%;                /* full width */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  z-index: 20;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.nav .logo a {
+  font-size: 1.6rem; /* thoda chhota ya bada kar sakte ho */
+  font-weight: 700;
+}
+
+.nav .nav-links li a {
+  font-size: 1rem; /* thoda chhota kar diya */
+  padding: 8px 12px;
+}
+
+.hamburger span {
+  height: 2px; /* chhota aur thin */
+  width: 25px; /* lamba aur thin */
+  background: #333;
+  margin: 4px 0;
+  display: block;
+  border-radius: 2px;
+}
+
+
+    /* Hamburger (Mobile) */
+    .hamburger {
+      display: none;
+      font-size: 30px;
+      cursor: pointer;
+      color: #0056d6;
+    }
+
+    @media (max-width: 768px) {
+      .nav ul {
+        flex-direction: column;
+        display: none;
+        background-color: #ffffff;
+        width: 100%;
+        padding: 15px;
+      }
+
+      .nav ul.show {
+        display: block;
+      }
+
+      .hamburger {
+        display: block;
+      }
+    }
+
+    /* BASE NAVBAR */
+    /* General Nav */
+    /* General Nav */
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      font-family: "Segoe UI", sans-serif;
+      position: fixed;
+      /* fixed instead of sticky */
+      top: 0;
+      /* top pe hamesha */
+      left: 0;
+      width: 100%;
+      z-index: 9999;
+      /* sabke upar */
+      background: #0d1b2a;
+      /* solid color */
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Add top padding to header so content na chhup jaye nav ke niche */
+
+
+
+    /* Logo */
+    .logo a {
+      text-decoration: none;
+      color: #fff;
+      /* white logo text */
+      font-size: 1.5rem;
+      font-weight: 700;
+      transition: 0.3s ease;
+    }
+
+    .logo a:hover {
+      color: #00c6ff;
+    }
+
+    /* Nav Menu */
+    #nav-menu {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    #nav-menu li a {
+      text-decoration: none;
+      color: #fff;
+      /* white menu links */
+      font-weight: 500;
+      transition: 0.3s ease;
+    }
+
+    #nav-menu li a:hover {
+      color: #00c6ff;
+    }
+
+    /* Hamburger (Mobile) */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+      gap: 5px;
+    }
+
+    .hamburger span {
+      width: 25px;
+      height: 3px;
+      background: #fff;
+      border-radius: 2px;
+    }
+
+    /* Responsive */
+    @media screen and (max-width: 1200px) {
+      #nav-menu {
+        display: none;
+        position: absolute;
+        top: 65px;
+        right: 30px;
+        background: #0d1b2a;
+        flex-direction: column;
+        padding: 15px 20px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      }
+
+      #nav-menu.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+  .nav {
+    height: auto;          
+    padding: 10px 20px;
+  }
+
+
+  .nav-links li a {
+  line-height: normal;  /* fixed height ki zarurat nahi */
+  padding: 0 15px;
+  display: inline-block;
+}
+
+}
+
+   /* ===== ULTRA SEARCH SECTION ===== */
+   /* Section Background */
+   /* SEARCH FORM – ULTRA CONTACT STYLE */
+.ultra-search-form {
+  position: relative;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 12px 15px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, rgba(0,123,255,0.8), rgba(0,200,255,0.6));
+  border: 2px solid #007bff;
+  box-shadow: 0 8px 20px rgba(0,123,255,0.3);
+}
+
+.ultra-search-form input {
+  flex: 1;
+  padding: 14px 20px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #fff; /* white text for readability */
+  background: rgba(255,255,255,0.15); /* slight glass effect */
+}
+
+.ultra-search-form input::placeholder {
+  color: rgba(255,255,255,0.8); /* placeholder visible */
+}
+
+.ultra-search-form input:focus {
+  background: rgba(255,255,255,0.25);
+  box-shadow: 0 0 10px rgba(0,255,255,0.5);
+}
+
+.ultra-search-form button {
+  padding: 14px 25px;
+  border-radius: 12px;
+  border: none;
+  background: #00d4ff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ultra-search-form button:hover {
+  background: #007bff;
+  box-shadow: 0 5px 15px rgba(0,123,255,0.3);
+}
+
+/* Autocomplete styling */
+#autocomplete-list {
+  position: absolute;
+  top: 100%;
+  left:0;
+  right:0;
+  background: #fff;
+  border: 1px solid #007bff;
+  max-height: 200px;
+  overflow-y: auto;
+  display: none;
+  z-index: 1000;
+  border-radius: 0 0 12px 12px;
+}
+
+#autocomplete-list div {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+#autocomplete-list div:hover {
+  background: #007bff;
+  color: #fff;
+  font-weight: 600;
+}
+
+
+  /* RESET & BASIC STYLES */
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Poppins', sans-serif; }
+
+body {
+  background: #f0f4f8;
+  color: #333;
+}
+
+/* HERO HEADER */
+/* =========================
+   🔍 ULTRA SCHOOL SEARCH
+   ========================= */
+.search-header {
+  text-align: center;
+  padding: 60px 20px 30px;
+  background: linear-gradient(135deg, #007bff, #00aaff);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.search-header h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 20px rgba(0, 123, 255, 0.7);
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeSlide 1s ease forwards;
+}
+
+.search-header p {
+  font-size: 1.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeSlide 1s ease forwards;
+  animation-delay: 0.5s;
+}
+.search-container{
+  padding: 50px;
+    text-align: center;
+  color: #0b3d91;
+  font-size: 1rem; /* thoda bada */
+  margin-bottom: 50px;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s ease forwards;
+  animation-delay: 0.2s;
+}
+
+/* Search Section Container */
+.search-section {
+  padding: 50px 20px;
+  background: #f5faff;
+}
+
+.ultra-search-form {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  display: flex;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  padding: 15px;
+  border-radius: 15px;
+  backdrop-filter: blur(15px);
+  border: 2px solid rgba(0, 123, 255, 0.4);
+  box-shadow: 0 0 25px rgba(0, 123, 255, 0.3);
+  transition: all 0.3s ease;
+  color: black;
+}
+
+.ultra-search-form input {
+  flex: 1;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: black;
+}
+
+.ultra-search-form input:focus {
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.6);
+  border: 2px solid black;
+}
+
+.ultra-search-form button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 12px;
+  background: #007bff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ultra-search-form button:hover {
+  background: #1fb6ff;
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.7);
+}
+
+/* Autocomplete List */
+#autocomplete-list {
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.3);
+}
+
+/* Result Box */
+#search-result-box {
+  margin: 30px auto;
+  padding: 25px;
+  max-width: 1000px;
+  display: none;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(0, 123, 255, 0.4);
+  box-shadow: 0 0 30px rgba(0, 123, 255, 0.5);
+  animation: fadeIn 0.6s ease-out;
+  text-align: center;
+}
+
+#search-result-box h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #007bff;
+  text-shadow: 0 0 15px rgba(0, 123, 255, 0.6);
+  font-weight: 800;
+}
+
+/* Animations */
+@keyframes fadeSlide {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media screen and (max-width:768px){
+  .search-header h1 { font-size: 2.5rem; }
+  .search-header p { font-size: 1.2rem; }
+  .ultra-search-form { flex-direction: column; }
+  .ultra-search-form button { width: 100%; }
+}
+
+
+   /* SCHOOL INFO CARDS */
+   /* 🔵 Ultra Modern Facilities Section */
+   .facilities {
+     background: linear-gradient(135deg, #e8f0ff, #f5f8ff);
+     padding: 70px 20px;
+     text-align: center;
+   }
+
+   /* 🔥 Card Layout */
+   .school-info-container {
+     display: flex;
+     justify-content: center;
+     flex-wrap: wrap;
+     gap: 35px;
+   }
+
+   /* 💎 Glassmorphism Premium Card */
+   .school-info {
+     width: 310px;
+     background: rgba(255, 255, 255, 0.6);
+     backdrop-filter: blur(12px);
+     border-radius: 18px;
+     border: 1px solid rgba(0, 85, 214, 0.25);
+     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08),
+       0 0 25px rgba(0, 85, 214, 0.18);
+     padding: 10px;
+     transition: 0.4s ease;
+     position: relative;
+     overflow: hidden;
+   }
+
+   /* ✨ Neon Edge on Hover */
+   .school-info:hover {
+     transform: translateY(-10px) scale(1.03);
+     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.14),
+       0 0 35px rgba(0, 85, 214, 0.35);
+     border-color: #0056d6;
+   }
+
+   /* 🔵 Title */
+   .school-info h3 {
+     color: #0056d6;
+     font-weight: 700;
+     margin-bottom: 14px;
+     letter-spacing: 0.5px;
+     font-size: 1.3rem;
+   }
+
+   /* 🌟 Button Ultra Pro Max */
+   .school-info button {
+     background: linear-gradient(135deg, #ffd200, #ffba00);
+     border: none;
+     padding: 12px 22px;
+     border-radius: 30px;
+     color: black;
+     cursor: pointer;
+     font-weight: bold;
+     font-size: 0.95rem;
+     box-shadow: 0 4px 12px rgba(255, 204, 0, 0.4);
+     transition: 0.35s ease;
+   }
+
+   /* 🚀 Button Hover */
+   .school-info button:hover {
+     background: linear-gradient(135deg, #ffe35c, #ffcf2e);
+     box-shadow: 0 6px 18px rgba(255, 204, 0, 0.55);
+     transform: translateY(-3px);
+   }
+
+   /* ⭐ Extra Touch: Light Shine Effect */
+   .school-info::before {
+     content: "";
+     position: absolute;
+     top: -80px;
+     left: -80px;
+     width: 180px;
+     height: 180px;
+     background: rgba(0, 119, 255, 0.12);
+     border-radius: 50%;
+     filter: blur(60px);
+     transition: 0.5s ease;
+   }
+
+   .school-info:hover::before {
+     top: -100px;
+     left: -100px;
+     filter: blur(80px);
+   }
+
+   .facilities,
+   .about-section,
+   .location-section {
+     padding: 60px 20px;
+     text-align: center;
+     color: #222;
+   }
+
+   .facilities h2,
+   .about-section h2,
+   .location-section h2 {
+     font-size: 2.5rem;
+     font-weight: 800;
+     background: linear-gradient(90deg, #0056d6, #00a2ff);
+     background-clip: text;
+     -webkit-background-clip: text;
+     color: transparent;
+     margin-bottom: 40px;
+   }
+
+   /* 🏫 SCHOOL FACILITIES GRID */
+   .school-info-container {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+     gap: 30px;
+   }
+
+   .school-info {
+     background: #fff;
+     padding: 20px;
+     border-radius: 20px;
+     box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+     transition: 0.3s;
+   }
+
+   .school-info:hover {
+     transform: translateY(-10px);
+     box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+   }
+
+   .school-info img {
+     width: 100%;
+     height: 180px;
+     object-fit: cover;
+     border-radius: 15px;
+     margin-bottom: 10px;
+   }
+
+   .school-info button {
+     margin-top: 10px;
+     padding: 10px 18px;
+     border: none;
+     background: #0056d6;
+     color: white;
+     border-radius: 10px;
+     cursor: pointer;
+     transition: 0.3s;
+   }
+
+   .school-info button:hover {
+     background: #003f9c;
+   }
+
+   .school-info button a {
+     color: white;
+     text-decoration: none;
+   }
+
+   /* ABOU/* =========================
+   🌊 ABOUT PAGE ULTRA BLUE-WHITE THEME
+   ========================= */
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f7fb;
+  color: #111;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   HERO / HEADER
+   ========================= */
+.about-hero {
+  position: relative;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('https://images.unsplash.com/photo-1596496059272-415d55d1b69d?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat;
+  overflow: hidden;
+}
+
+.about-hero .overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #007bff, #00aaff);
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+/* =========================
+   ABOUT SECTION
+   ========================= */
+.about-hero {
+  height: 250px;
+  background: linear-gradient(135deg, #4a90e2, #6ec6ff);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+
+.about-hero .hero-title {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  animation: popIn 1.4s ease-out 1;
+}
+
+@keyframes popIn {
+  0% { opacity: 0; transform: translateY(30px) scale(0.95); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.who-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.who-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-left: 4px solid #4a90e2;
+  transition: 0.3s;
+}
+
+.who-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+.why-box {
+  border: 2px solid #4a90e2;
+  border-radius: 14px;
+  padding: 30px;
+  margin-top: 40px;
+  background: #f8fbff;
+}
+
+.why-list {
+  margin-top: 15px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.why-list li {
+  padding: 10px 0;
+  font-size: 17px;
+  font-weight: 500;
+  border-bottom: 1px solid #e1e8f5;
+}
+
+.why-list li:last-child {
+  border-bottom: none;
+}
+
+
+   /* RESET & BOX-SIZING */
+   * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+   }
+
+   /* ===== LOCATIONS ===== */
+   .location-section {
+     padding: 40px 10px 20px 10px;
+     /* reduced horizontal padding */
+     text-align: center;
+   }
+
+   .location-section h2 {
+     font-size: 36px;
+     font-weight: 800;
+     color: #0078ff;
+     margin-bottom: 8px;
+   }
+
+   .loc-subtitle {
+     font-size: 16px;
+     color: #555;
+     margin-bottom: 25px;
+   }
+
+   /* Grid starts from left corner */
+   .locations-grid {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+     gap: 20px;
+     justify-items: start;
+     /* LEFT corner start */
+     margin-bottom: 0;
+   }
+
+   /* Map Boxes */
+   .map-box {
+     width: 100%;
+     max-width: 360px;
+     background: #fff;
+     border-radius: 18px;
+     padding: 15px;
+     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+     border: 1px solid rgba(0, 120, 255, 0.15);
+     transition: 0.3s;
+   }
+
+   .map-box:hover {
+     transform: translateY(-5px) scale(1.02);
+     border-color: #0078ff;
+   }
+
+   .map-box iframe {
+     width: 100%;
+     height: 230px;
+     border-radius: 14px;
+     border: none;
+   }
+
+   .map-box p {
+     margin-top: 10px;
+     font-weight: 600;
+     color: #333;
+   }
+
+   /* ===== SITE MAP ===== */
+  /* =========================
+   🌐 SITE MAP ULTRA BLUE-WHITE THEME
+   ========================= */
+
+/* =========================
+   🌐 SITEMAP HERO & ANIMATION
+   ========================= */
+
+/* =========================
+   🌐 SITEMAP HERO
+   ========================= */
+.sitemap-hero {
+  position: relative;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   background: linear-gradient(135deg, #007bff, #00aaff);/* blue → light blue gradient */
+  overflow: hidden;
+}
+
+.sitemap-hero .overlay {
+  display: none; /* remove dark overlay */
+}
+
+.sitemap-hero .hero-content {
+  text-align: center;
+  color: #fff;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1.2s ease forwards;
+}
+
+.sitemap-hero .hero-content h1 {
+  font-size: 4rem; /* bada header */
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.sitemap-hero .hero-content p {
+  font-size: 1.5rem;
+  margin-top: 10px;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1.2s ease forwards;
+  animation-delay: 0.5s;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media screen and (max-width: 768px){
+  .sitemap-hero .hero-content h1 {
+    font-size: 3rem;
+  }
+  .sitemap-hero .hero-content p {
+    font-size: 1.2rem;
+  }
+}
+
+/* =========================
+   SITEMAP GRID + CARD ANIMATION
+   ========================= */
+.sitemap-section {
+  padding: 70px 20px;
+}
+
+.sitemap-title {
+  text-align: center;
+  color: #0b3d91;
+  font-size: 3rem; /* thoda bada */
+  margin-bottom: 50px;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s ease forwards;
+  animation-delay: 0.2s;
+}
+
+.sitemap-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  
+}
+
+.page-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px 20px;
+  text-align: center;
+  text-decoration: none;
+  color: #111;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.page-card.active-card {
+  border: 2px solid #1fb6ff;
+}
+
+.page-card .icon {
+  font-size: 2.5rem;
+  color: #1fb6ff;
+  margin-bottom: 15px;
+}
+
+.page-card h3 {
+  font-size: 1.2rem;
+  color: #0b3d91;
+  margin-bottom: 10px;
+}
+
+.page-card p {
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.page-card .btn {
+  display: inline-block;
+  background: #1fb6ff;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  transition: background 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+}
+
+.page-card .btn:hover {
+  background: #0b3d91;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   ANIMATIONS
+   ========================= */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media screen and (max-width: 900px) {
+  .sitemap-grid {
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .sitemap-hero .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .sitemap-hero .hero-content p {
+    font-size: 1rem;
+  }
+}
+
+   /* CONTACT */
+   /* 💬 CONTACT SECTION */
+/* 🔹 Contact Header */
+.contact-header {
+   background: linear-gradient(135deg, #007bff, #00aaff);
+  color: #fff;
+  text-align: center;
+  padding: 70px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.contact-header h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  text-shadow: 0 0 15px rgba(255,255,255,0.3);
+  animation: slideDown 1s ease-out;
+}
+
+.contact-header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  animation: fadeIn 1.5s ease-out;
+}
+
+/* 🔹 Contact Section */
+.contact-section {
+  background: #f0f8ff;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.contact-container {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  width: 100%;
+  justify-content: center;
+}
+
+/* Contact Info */
+.contact-info {
+  flex: 1 1 350px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 123, 255, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.contact-info:hover {
+  transform: translateY(-5px);
+}
+
+.contact-info h2 {
+  color: #007bff;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.contact-info p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.info-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.info-box i {
+  font-size: 1.5rem;
+  color: #00aaff;
+}
+
+.info-box h4 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.info-box p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Contact Form */
+.contact-form-box {
+  flex: 1 1 400px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 123, 255, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.contact-form-box:hover {
+  transform: translateY(-5px);
+}
+
+.contact-form-box h2 {
+  color: #007bff;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.contact-form-box input,
+.contact-form-box textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #00c6ff;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.contact-form-box input:focus,
+.contact-form-box textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 10px rgba(0,123,255,0.3);
+}
+
+.contact-form-box button {
+  background: #007bff;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.contact-form-box button:hover {
+  background: #00c6ff;
+  box-shadow: 0 5px 20px rgba(0,123,255,0.4);
+}
+
+/* Animations */
+@keyframes slideDown {
+  from { transform: translateY(-30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+  .contact-section {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+
+   /* FOOTER */
+   .ultra-footer {
+     background: #111;
+     color: #fff;
+     padding: 40px 0;
+     font-family: Arial, sans-serif;
+   }
+
+   .footer-container {
+     max-width: 1200px;
+     margin: auto;
+     display: flex;
+     justify-content: space-between;
+     /* aligns columns evenly */
+     align-items: flex-start;
+     /* aligns top edges equally */
+     gap: 40px;
+     /* equal spacing between columns */
+   }
+
+   .footer-col {
+     flex: 1;
+     /* all columns same width */
+   }
+
+   .footer-col h3 {
+     margin-bottom: 15px;
+   }
+
+   .footer-col a {
+     display: block;
+     color: #ccc;
+     margin-bottom: 8px;
+     text-decoration: none;
+   }
+
+   .footer-col a:hover {
+     color: #fff;
+   }
+
+   .footer-bottom {
+     text-align: center;
+     padding: 15px 0;
+     margin-top: 30px;
+     border-top: 1px solid #333;
+     color: #ccc;
+   }
+
+   /* === ULTRA PREMIUM FOOTER === */
+   .ultra-footer {
+     background: #0d1b2a;
+     color: #dfe6ee;
+     padding: 25px 20px 15px;
+     /* padding kam ki */
+     font-family: "Segoe UI", sans-serif;
+     font-size: 13px;
+     /* thoda chota text */
+   }
+
+   .footer-container {
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: space-between;
+     gap: 20px;
+     /* columns ke beech kam gap */
+     max-width: 1200px;
+     margin: auto;
+   }
+
+   .footer-col h3 {
+     font-size: 1.1rem;
+     /* heading choti */
+     background: linear-gradient(90deg, #00c6ff, #0072ff);
+     background-clip: text;
+     -webkit-background-clip: text;
+     color: transparent;
+     font-weight: 700;
+     margin-bottom: 10px;
+   }
+
+   .footer-col p,
+   .footer-col a {
+     font-size: 0.85rem;
+     /* chota aur compact */
+     color: #dfe6ee;
+     text-decoration: none;
+     display: block;
+     margin-bottom: 4px;
+     /* margin kam */
+     transition: 0.3s ease;
+   }
+
+   .footer-col a:hover {
+     color: #00c6ff;
+     padding-left: 2px;
+   }
+
+   .footer-bottom {
+     text-align: center;
+     margin-top: 20px;
+     font-size: 0.8rem;
+     /* chota bottom text */
+     opacity: 0.7;
+   }
+
+   /* 📱 MOBILE RESPONSIVE FIX FINAL */
+   /* =============================== */
+
+   @media (max-width: 768px) {
+
+     /* 🔹 Navbar Fix */
+     .nav {
+       padding: 12px 20px;
+     }
+
+     #nav-menu {
+       width: 100%;
+       right: 0;
+       left: 0;
+       text-align: center;
+     }
+
+     #nav-menu li {
+       padding: 8px 0;
+     }
+
+     /* 🔹 Header Text */
+     .brand-text h1 {
+       font-size: 2.2rem !important;
+     }
+
+     .brand-text h3 {
+       font-size: 1rem !important;
+     }
+
+     .cta-btn {
+       padding: 8px 18px;
+       font-size: 0.9rem;
+     }
+
+     /* 🔹 Cards Responsive Grid */
+     .school-info-container {
+       grid-template-columns: 1fr !important;
+       gap: 20px !important;
+       padding: 0 15px;
+     }
+
+     .school-info {
+       width: 100% !important;
+       margin: auto;
+       padding: 15px !important;
+     }
+
+     .school-info img {
+       height: 160px !important;
+     }
+
+     /* 🔹 About Cards */
+     .school-grid {
+       grid-template-columns: 1fr !important;
+       padding: 0 10px;
+     }
+
+     .school-card {
+       padding: 18px !important;
+     }
+
+     /* 🔹 Location Maps */
+     .map-container {
+       grid-template-columns: 1fr !important;
+     }
+
+     .map-container iframe {
+       width: 100% !important;
+       height: 260px !important;
+     }
+
+     /* 🔹 Sitemap Links */
+     .sitemap a {
+       width: 100%;
+     }
+
+     /* 🔹 Contact Form */
+     #contact-form {
+       width: 100%;
+       padding: 20px !important;
+     }
+
+     /* 🔹 Footer */
+     .footer-container {
+       flex-direction: column;
+       text-align: center;
+     }
+
+     .footer-col {
+       width: 100%;
+     }
+
+     .footer-bottom {
+       font-size: 0.75rem !important;
+     }
+   }

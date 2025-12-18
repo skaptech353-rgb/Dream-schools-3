@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SiteMap - Dream Schools</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+ <nav class="nav">
+  <!-- Logo (Click to Home) -->
+  <div class="logo">
+    <a href="index.html">Dream Schools</a>
+  </div>
+
+  <!-- Navigation Links -->
+  <ul id="nav-menu" class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Schools</a></li>
+    <li><a href="search.html">Search</a></li>
+    <li><a href="sitemap.html">Site Map</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <!-- Hamburger -->
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+<section class="sitemap-hero" id="sitemap">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>🌐 Website Site Map</h1>
+    <p>Quick overview of all pages and sections of Dream Schools website.</p>
+  </div>
+</section>
+
+<section class="sitemap-section" id="sitemap">
+<h2 class="sitemap-title">🌐 Website Site Map</h2>
+
+  <div class="sitemap-grid">
+
+    <a href="index.html" class="page-card">
+      <i class="fas fa-home icon"></i>
+      <h3>Home</h3>
+      <p>Your starting point for discovering amazing educational institutions.</p>
+      <span class="btn">Visit Home</span>
+    </a>
+
+    <a href="about.html" class="page-card">
+      <i class="fas fa-info-circle icon"></i>
+      <h3>About Schools</h3>
+      <p>History, mission, and philosophy of our featured schools.</p>
+      <span class="btn">Learn More</span>
+    </a>
+
+    <a href="index.html#facilities" class="page-card">
+      <i class="fas fa-swimming-pool icon"></i>
+      <h3>Facilities</h3>
+      <p>Labs, libraries, sports, and high-tech learning spaces.</p>
+      <span class="btn">View Facilities</span>
+    </a>
+
+    <a href="search.html" class="page-card">
+      <i class="fas fa-search icon"></i>
+      <h3>Search</h3>
+      <p>Find schools based on location and programs.</p>
+      <span class="btn">Start Searching</span>
+    </a>
+
+    <a href="index.html#locations" class="page-card">
+      <i class="fas fa-map-marker-alt icon"></i>
+      <h3>Location</h3>
+      <p>Explore school locations via interactive maps.</p>
+      <span class="btn">View Locations</span>
+    </a>
+
+    <a href="sitemap.html" class="page-card active-card">
+      <i class="fas fa-sitemap icon"></i>
+      <h3>Site Map</h3>
+      <p>You are currently viewing the main site navigation page.</p>
+      <span class="btn">Current Page</span>
+    </a>
+
+    <a href="contact.html" class="page-card">
+      <i class="fas fa-envelope icon"></i>
+      <h3>Contact</h3>
+      <p>Reach us for inquiries, visits, and support.</p>
+      <span class="btn">Contact Us</span>
+    </a>
+
+  </div>
+</section>
+<footer class="ultra-footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <h3>About Us</h3>
+      <p>
+        We are dedicated to providing high-quality services and digital solutions 
+        that help individuals and businesses grow. Our mission is to deliver 
+        reliable, innovative, and user-friendly experiences that make a real 
+        difference. With a focus on trust, transparency, and excellence, we aim 
+        to build long-term relationships and offer value that goes beyond expectations.
+      </p>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+     <a href="index.html">Home</a>
+    <a href="about.html">About Schools</a>
+    <a href="index.html#facilities">Facilities</a>
+    <a href="index.html#search">Search</a>
+    <a href="index.html#location">Location</a>
+    <a href="sitemap.html">Site Map</a>
+    <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h3>Contact Info</h3>
+      <p>📍 Karachi, Pakistan</p>
+      <p>📞 +92 300 1234567</p>
+      <p>📧 info@dreamweaver.edu.pk</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 The Dream Weaver School — Designed With ❤️ Aptech Team
+  </div>
+</footer>
+
+    <script>
+const cards = document.querySelectorAll('.page-card');
+
+function revealCards() {
+  const triggerBottom = window.innerHeight * 0.85;
+
+  cards.forEach(card => {
+    const cardTop = card.getBoundingClientRect().top;
+
+    if(cardTop < triggerBottom){
+      card.style.opacity = '1';
+      card.style.transform = 'translateY(0)';
+      card.style.transition = 'all 0.8s ease-out';
+    }
+  });
+}
+
+window.addEventListener('scroll', revealCards);
+window.addEventListener('load', revealCards);
+
+  function toggleMenu() {
+  const navLinks = document.querySelector('.nav-links');
+  navLinks.classList.toggle('active');
+}
+
+// Close menu when link clicked
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    const navLinks = document.querySelector('.nav-links');
+    if(navLinks.classList.contains('active')){
+      navLinks.classList.remove('active');
+    }
+  });
+});
+
+
+  </script>
+</body>
+</html>

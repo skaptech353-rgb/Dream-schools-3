@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultra School Search</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+ <nav class="nav">
+  <!-- Logo (Click to Home) -->
+  <div class="logo">
+    <a href="index.html">Dream Schools</a>
+  </div>
+
+  <!-- Navigation Links -->
+  <ul id="nav-menu" class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Schools</a></li>
+    <li><a href="search.html">Search</a></li>
+    <li><a href="sitemap.html">Site Map</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <!-- Hamburger -->
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+
+  <!-- SEARCH HEADER -->
+  <header class="search-header">
+    <h1>🔍 Ultra School Search</h1>
+    <p>Find your dream school instantly</p>
+  </header>
+
+  <!-- SEARCH FORM -->
+   <section id="search" class="search-section">
+  <div class="search-container">
+    <h2>🔍 Find Your School Instantly</h2>
+
+    <form id="search-form" class="ultra-search-form" style="position:relative;">
+  <input type="text" id="search-input" placeholder="Type school name..." autocomplete="off" required>
+  <button type="submit">Search</button>
+  <div id="autocomplete-list" style="
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    background:white;
+    border:1px solid #ccc;
+    border-top:none;
+    z-index:1000;
+    max-height:200px;
+    overflow-y:auto;
+    display:none;
+  "></div>
+</form>
+
+    <div id="search-result" class="result"></div>
+  </div>
+<div id="search-result-box" style="
+  margin:30px auto;
+  padding:25px;
+  max-width:1000px;
+  display:none;
+  border-radius:20px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 0 25px rgba(0, 123, 255, 0.4);
+  animation: fadeIn 0.6s ease-out;
+  text-align: center;
+">
+  <h2 style="
+    margin-bottom:20px;
+    font-size:28px;
+    color:#007bff;
+    text-shadow:0 0 10px rgba(0, 123, 255, 0.6);
+    text-align:center;
+    font-weight:800;
+  ">🔍 Ultra Search Result</h2>
+
+  <div id="result-card" style="
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  "></div>
+
+  <div id="result-map" style="
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  "></div>
+</div>
+
+<style>
+@keyframes fadeIn {
+  from { opacity:0; transform: translateY(-20px); }
+  to { opacity:1; transform: translateY(0); }
+}
+</style>
+</section>
+
+  <!-- SCHOOL CARDS VISIBLE -->
+     <section id="facilities" class="facilities">
+    <h2>Our Schools and Facilities</h2><br>
+    <div class="school-info-container">
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs59NNjks5lkbWWUs4uTY3wqGlqxBhwzNwng&s"
+          alt="Smart School">
+        <h3>The Smart School – North Nazimabad</h3>
+        <p>Maximum Intake: 700 students<br>Library: Yes<br>Canteen: Yes<br>Boarding: Yes<br>Sports: Football, Cricket,
+          Basketball</p>
+        <button><a href="https://drive.google.com/file/d/1NzVw3SI9LaIvdJzgx2BWTlJ4gm1IVeee/view?usp=sharing" target="_blank">Open Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrRC-v17LY9mE9GmfQbPDaE1LCXtWkpTi3Fw&s"
+          alt="Paradise School">
+        <h3>The Paradise School – Downtown Campus</h3>
+        <p>Maximum Intake: 500 students<br>Library: Yes<br>Canteen: Yes<br>Boarding: Yes<br>Sports: Cricket, Table
+          Tennis</p>
+        <button><a href="https://drive.google.com/file/d/1FTJiArmrvj_3RSLj3CqM3jQPmEXWlR_z/view?usp=sharing" target="_blank">Open Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgEkTey0FVYka7D0AY2f9CoUv903WsU1McGg&s"
+          alt="Happy Palace">
+        <h3>Happy Palace Grammar School – FB Area</h3>
+        <p>Maximum Intake: 850 students<br>Library: Yes<br>Canteen: Yes<br>Boarding: No<br>Sports: Football, Badminton
+        </p>
+        <button><a href="https://drive.google.com/file/d/1JCA96mzwfqCbC1UOQ2Q0ZU3Iaf4q8o3M/view?usp=drive_link" target="_blank">Open Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0MDfRu1ymhyku_ckbPe2rRwsdz1JxZS61DA&s"
+          alt="Oxford International">
+        <h3>Oxford International English School – Gulshan</h3>
+        <p>Maximum Intake: 600 students<br>Library: Yes<br>Canteen: Yes<br>Sports: Cricket, Basketball, Football, hockey
+        </p>
+        <button><a href="https://drive.google.com/file/d/1H3icNMJuXrh88e4dChp5rL12E9GZwuZa/view?usp=drive_link" target="_blank">Open
+            Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRS0tcyIx1Q9Ck7NjgYiXSomWBGjebf6qbNw&s"
+          alt="City Beacon">
+        <h3>The Beacon School – Saddar Campus</h3>
+        <p>Maximum Intake: 750 students<br>Library: Yes<br>Canteen: Yes<br>Sports: Gymnastics, Football</p>
+        <button><a href="https://drive.google.com/file/d/1pZPY365TnP_hNBznFx4nCh3XMlo2RBjb/view?usp=drive_link" target="_blank">Open Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img
+          src="https://www.crescentschool.edu.pk/wp-content/uploads/elementor/thumbs/school-logo-p1ridslgilis3fpht2hubthjia16sen2xb8pqn05ea.png"
+          alt="Crescent Model">
+        <h3>Crescent Model School – Clifton</h3>
+        <p>Maximum Intake: 900 students<br>Library: Yes<br>Canteen: Yes<br>Sports: Cricket, Swimming</p>
+        <button><a href="https://drive.google.com/file/d/1R_1wsdY5WTfJGukOLWurrTUcCL0F4Z3E/view?usp=drive_link" target="_blank">Open Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLIxT4r3Dqif38lHND7vM5THrA36ANlzmPGg&s"
+          alt="Superior Public">
+        <h3>Superior Public School – Korangi</h3>
+        <p>Maximum Intake: 650 students<br>Library: Yes<br>Canteen: No<br>Sports: Volleyball, Football</p>
+        <button><a href="https://drive.google.com/file/d/1ftyBUtgG4ocePxcdSVYtGqEC2dEsLxOC/view?usp=drive_link" target="_blank">Open Info</a></button>
+      </div>
+
+      <div class="school-info">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDqnQ6Ov84Xgx1ptACR8NbdBULoWwVuRJ6qA&s"
+          alt="Aspire Scholars">
+        <h3>Aspire Scholars Academy – PECHS</h3>
+        <p>Maximum Intake: 500 students<br>Library: Yes<br>Canteen: Yes<br>Sports: Cricket, Table Tennis</p>
+        <button><a href="https://drive.google.com/file/d/1DT7-TTuSFEvOf00f6YXfg4cr-x6DFCg1/view?usp=drive_link" target="_blank">Open Info</a></button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LOCATIONS -->
+     <section id="location" class="location-section">
+  <h2>📍 Our Locations</h2>
+  <p class="loc-subtitle">Find our campuses across Karachi.</p>
+
+  <div class="locations-grid">
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=The+Smart+School+North+Nazimabad&output=embed"></iframe>
+      <p>The Smart School – North Nazimabad</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=The+Paradise+School+Downtown+Karachi&output=embed"></iframe>
+      <p>The Paradise School – Downtown</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=Happy+Palace+Grammar+School+FB+Area&output=embed"></iframe>
+      <p>Happy Palace Grammar School – FB Area</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=Oxford+International+School+Gulshan&output=embed"></iframe>
+      <p>Oxford International School – Gulshan</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=City+Beacon+School+Saddar+Karachi&output=embed"></iframe>
+      <p>City Beacon School – Saddar</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=Crescent+Model+School+Clifton&output=embed"></iframe>
+      <p>Crescent Model School – Clifton</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=Superior+Public+School+Korangi&output=embed"></iframe>
+      <p>Superior Public School – Korangi</p>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=Aspire+Scholars+Academy+PECHS&output=embed"></iframe>
+      <p>Aspire Scholars Academy – PECHS</p>
+    </div>
+
+  </div>
+</section>
+<footer class="ultra-footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <h3>About Us</h3>
+      <p>
+        We are dedicated to providing high-quality services and digital solutions 
+        that help individuals and businesses grow. Our mission is to deliver 
+        reliable, innovative, and user-friendly experiences that make a real 
+        difference. With a focus on trust, transparency, and excellence, we aim 
+        to build long-term relationships and offer value that goes beyond expectations.
+      </p>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+     <a href="index.html">Home</a>
+    <a href="about.html">About Schools</a>
+    <a href="index.html#facilities">Facilities</a>
+    <a href="index.html#search">Search</a>
+    <a href="index.html#location">Location</a>
+    <a href="sitemap.html">Site Map</a>
+    <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h3>Contact Info</h3>
+      <p>📍 Karachi, Pakistan</p>
+      <p>📞 +92 300 1234567</p>
+      <p>📧 info@dreamweaver.edu.pk</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 The Dream Weaver School — Designed With ❤️ Aptech Team
+  </div>
+</footer>
+  <script>
+    function toggleMenu() {
+  const navLinks = document.querySelector('.nav-links');
+  navLinks.classList.toggle('active');
+}
+
+// Close menu when link clicked
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    const navLinks = document.querySelector('.nav-links');
+    if(navLinks.classList.contains('active')){
+      navLinks.classList.remove('active');
+    }
+  });
+});
+// Select elements
+const searchForm = document.getElementById("search-form");
+const searchInput = document.getElementById("search-input");
+const autocompleteList = document.getElementById("autocomplete-list");
+const resultBox = document.getElementById("search-result-box");
+const resultCard = document.getElementById("result-card");
+const resultMap = document.getElementById("result-map");
+
+// Get all cards and maps
+const schoolCards = document.querySelectorAll(".school-info");
+const mapBoxes = document.querySelectorAll(".map-box");
+
+// Extract school names for autocomplete
+const schoolNames = Array.from(schoolCards).map(card => card.querySelector("h3").innerText);
+
+// AUTOCOMPLETE
+searchInput.addEventListener("input", function() {
+  const query = searchInput.value.toLowerCase().trim();
+  autocompleteList.innerHTML = "";
+
+  if(query === ""){
+    autocompleteList.style.display = "none";
+    resultBox.style.display = "none";
+    return;
+  }
+
+  const matches = schoolNames.filter(name => name.toLowerCase().includes(query));
+
+  if(matches.length === 0){
+    autocompleteList.style.display = "none";
+    return;
+  }
+
+  autocompleteList.style.display = "block";
+  matches.forEach(name => {
+    const item = document.createElement("div");
+    item.style.padding = "8px";
+    item.style.cursor = "pointer";
+    item.innerHTML = name.replace(new RegExp(query, "i"), match => `<strong>${match}</strong>`);
+    
+    item.addEventListener("click", function() {
+      searchInput.value = name;
+      autocompleteList.style.display = "none";
+      showResult(name);
+    });
+
+    autocompleteList.appendChild(item);
+  });
+});
+
+// HIDE AUTOCOMPLETE ON OUTSIDE CLICK
+document.addEventListener("click", function(e){
+  if(!searchForm.contains(e.target)){
+    autocompleteList.style.display = "none";
+  }
+});
+
+// FORM SUBMIT
+searchForm.addEventListener("submit", function(e){
+  e.preventDefault();
+  showResult(searchInput.value);
+});
+
+// SHOW RESULT FUNCTION
+function showResult(query){
+  const lowerQuery = query.toLowerCase().trim();
+  
+  let matchedCard = null;
+  let matchedMap = null;
+
+  // Find matching card
+  schoolCards.forEach(card => {
+    if(card.querySelector("h3").innerText.toLowerCase().includes(lowerQuery)){
+      matchedCard = card.cloneNode(true);
+    }
+  });
+
+  // Find matching map
+  mapBoxes.forEach(map => {
+    if(map.querySelector("p").innerText.toLowerCase().includes(lowerQuery)){
+      matchedMap = map.cloneNode(true);
+    }
+  });
+
+  // If no match
+  if(!matchedCard || !matchedMap){
+    resultCard.innerHTML = "<p style='color:red;font-weight:bold;'>School not found.</p>";
+    resultMap.innerHTML = "";
+    resultBox.style.display = "block";
+    return;
+  }
+
+  // Clear previous
+  resultCard.innerHTML = "";
+  resultMap.innerHTML = "";
+
+  // Append matched card and map
+  resultCard.appendChild(matchedCard);
+  resultMap.appendChild(matchedMap);
+
+  resultBox.style.display = "block";
+  resultBox.scrollIntoView({behavior:"smooth"});
+}
+
+// CLEAR RESULT ON EMPTY INPUT
+searchInput.addEventListener("input", function(){
+  if(searchInput.value.trim() === ""){
+    resultBox.style.display = "none";
+    resultCard.innerHTML = "";
+    resultMap.innerHTML = "";
+  }
+});
+// Normalize string (remove special chars, lowercase, trim)
+function normalize(str){
+  return str.toLowerCase().replace(/[^a-z0-9 ]/g, '').trim();
+}
+
+// AUTOCOMPLETE
+searchInput.addEventListener("input", function() {
+  const query = normalize(searchInput.value);
+  autocompleteList.innerHTML = "";
+
+  if(query === ""){
+    autocompleteList.style.display = "none";
+    resultBox.style.display = "none";
+    return;
+  }
+
+  const matches = schoolNames.filter(name => normalize(name).includes(query));
+
+  if(matches.length === 0){
+    autocompleteList.style.display = "none";
+    return;
+  }
+
+  autocompleteList.style.display = "block";
+  matches.forEach(name => {
+    const item = document.createElement("div");
+    item.style.padding = "8px";
+    item.style.cursor = "pointer";
+    item.innerHTML = name.replace(new RegExp(searchInput.value, "i"), match => `<strong>${match}</strong>`);
+    
+    item.addEventListener("click", function() {
+      searchInput.value = name;
+      autocompleteList.style.display = "none";
+      showResult(name);
+    });
+
+    autocompleteList.appendChild(item);
+  });
+});
+
+document.addEventListener("click", function(e){
+  if(!searchForm.contains(e.target)){
+    autocompleteList.style.display = "none";
+  }
+});
+
+searchForm.addEventListener("submit", function(e){
+  e.preventDefault();
+  showResult(searchInput.value);
+});
+
+function showResult(query){
+  const normalizedQuery = normalize(query);
+  
+  let matchedCard = null;
+  let matchedMap = null;
+
+  // Match cards
+  schoolCards.forEach(card => {
+    if(normalize(card.querySelector("h3").innerText).includes(normalizedQuery)){
+      matchedCard = card.cloneNode(true);
+    }
+  });
+
+  // Match maps
+  mapBoxes.forEach(map => {
+    if(normalize(map.querySelector("p").innerText).includes(normalizedQuery)){
+      matchedMap = map.cloneNode(true);
+    }
+  });
+
+  // If card found but map not found, try relaxed matching
+  if(matchedCard && !matchedMap){
+    mapBoxes.forEach(map => {
+      if(normalize(map.querySelector("p").innerText).includes(normalizedQuery.split(" ")[0])){
+        matchedMap = map.cloneNode(true);
+      }
+    });
+  }
+
+  // Final check
+  if(!matchedCard || !matchedMap){
+    resultCard.innerHTML = "<p style='color:red;font-weight:bold;'>School not found.</p>";
+    resultMap.innerHTML = "";
+    resultBox.style.display = "block";
+    return;
+  }
+
+  // Show result
+  resultCard.innerHTML = "";
+  resultMap.innerHTML = "";
+  resultCard.appendChild(matchedCard);
+  resultMap.appendChild(matchedMap);
+
+  resultBox.style.display = "block";
+  resultBox.scrollIntoView({behavior:"smooth"});
+}
+
+// Clear result on empty input
+searchInput.addEventListener("input", function(){
+  if(searchInput.value.trim() === ""){
+    resultBox.style.display = "none";
+    resultCard.innerHTML = "";
+    resultMap.innerHTML = "";
+  }
+});
+
+function toggleMenu() {
+  const navLinks = document.querySelector('.nav-links');
+  navLinks.classList.toggle('active');
+}
+
+// Close menu when a link is clicked (for mobile)
+const navItems = document.querySelectorAll('.nav-links a');
+
+navItems.forEach(item => {
+  item.addEventListener('click', () => {
+    const navLinks = document.querySelector('.nav-links');
+    if(navLinks.classList.contains('active')){
+      navLinks.classList.remove('active');
+    }
+  });
+});
+  </script>
+
+</body>
+
+</html>

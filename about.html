@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Dream Schools</title>
+  <link rel="stylesheet" href="style.css" /> <!-- tumhari original CSS -->
+</head>
+<body>
+
+  <!-- NAVBAR (original, style.css se) -->
+  <nav class="nav">
+    <div class="logo"><a href="index.html">Dream Schools</a></div>
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Schools</a></li>
+      <li><a href="search.html">Search</a></li>
+      <li><a href="sitemap.html">Site Map</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- HERO -->
+ <header class="about-hero">
+  <div class="overlay"></div>
+  <div class="hero-content" data-aos="fade-down" data-aos-duration="1200">
+    <h1 class="hero-title">About Dream Schools</h1>
+    <p>Building a bright future with modern learning and strong values.</p>
+  </div>
+</header>
+
+  <!-- ABOUT SECTION -->
+ <section class="about-section">
+  <div class="about-intro ultra-container" data-aos="fade-up">
+    <h2>Who We Are</h2>
+  </div>
+
+  <div class="who-cards ultra-container">
+    <div class="who-card" data-aos="zoom-in" data-aos-delay="100">
+      <h3>Our Mission</h3>
+      <p>To provide affordable, modern education with discipline & creativity.</p>
+    </div>
+
+    <div class="who-card" data-aos="zoom-in" data-aos-delay="200">
+      <h3>Our Vision</h3>
+      <p>A nationwide network of top-quality schools for every student.</p>
+    </div>
+
+    <div class="who-card" data-aos="zoom-in" data-aos-delay="300">
+      <h3>Our Values</h3>
+      <p>Discipline, honesty, creativity, teamwork, and respect.</p>
+    </div>
+
+    <div class="who-card" data-aos="zoom-in" data-aos-delay="400">
+      <h3>Experienced Staff</h3>
+      <p>Modern teaching tools and activity-based learning for students.</p>
+    </div>
+  </div>
+</section>
+
+    <div class="why-box ultra-container" data-aos="fade-up">
+  <h2>Why Choose Dream Schools?</h2>
+
+  <ul class="why-list">
+    <li data-aos="fade-right" data-aos-delay="100">✔ Modern digital classrooms</li>
+    <li data-aos="fade-right" data-aos-delay="200">✔ Experienced & trained teachers</li>
+    <li data-aos="fade-right" data-aos-delay="300">✔ Smart learning tools & multimedia</li>
+    <li data-aos="fade-right" data-aos-delay="400">✔ Sports & creativity programs</li>
+    <li data-aos="fade-right" data-aos-delay="500">✔ Safe disciplined environment</li>
+    <li data-aos="fade-right" data-aos-delay="600">✔ Student-centered academic growth</li>
+  </ul>
+</div>
+
+
+  <!-- FOOTER (original, style.css se) -->
+  <footer class="ultra-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>About Us</h3>
+        <p>
+          We are dedicated to providing high-quality services and digital solutions 
+          that help individuals and businesses grow. Our mission is to deliver 
+          reliable, innovative, and user-friendly experiences that make a real 
+          difference. With a focus on trust, transparency, and excellence, we aim 
+          to build long-term relationships and offer value that goes beyond expectations.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Schools</a>
+        <a href="index.html#facilities">Facilities</a>
+        <a href="index.html#search">Search</a>
+        <a href="index.html#location">Location</a>
+        <a href="sitemap.html">Site Map</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h3>Contact Info</h3>
+        <p>📍 Karachi, Pakistan</p>
+        <p>📞 +92 300 1234567</p>
+        <p>📧 info@dreamweaver.edu.pk</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 The Dream Weaver School — Designed With ❤️ Aptech Team
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({duration:800, once:true});
+function toggleMenu() {
+  const navLinks = document.querySelector('.nav-links');
+  navLinks.classList.toggle('active');
+}
+
+// Close menu when link clicked
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    const navLinks = document.querySelector('.nav-links');
+    if(navLinks.classList.contains('active')){
+      navLinks.classList.remove('active');
+    }
+  });
+});
+
+  </script>
+
+</body>
+</html>
